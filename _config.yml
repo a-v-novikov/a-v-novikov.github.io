@@ -17,8 +17,8 @@ pagination:
     before: 3 # The number of links before the current page
     after: 3 # The number of links after the current page
 
-tag_page_layout: tag_page
-tag_page_dir: tags
+# tag_page_layout: tag_page
+# tag_page_dir: tags
 
 # jekyll-seo-tag configuration
 author: Alexander Novikov
