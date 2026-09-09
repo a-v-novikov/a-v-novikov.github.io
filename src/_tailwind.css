@@ -60,13 +60,15 @@
   --color-mlg: rgb(0, 91, 132);
   --color-lgt: rgb(251, 252, 253);
   
+  --color-lgt-mlg-20: color-mix(in oklch, var(--color-lgt) 20%, var(--color-mlg));
   --color-lgt-mlg-40: color-mix(in oklch, var(--color-lgt) 40%, var(--color-mlg));
   --color-lgt-mlg-60: color-mix(in oklch, var(--color-lgt) 60%, var(--color-mlg));
   --color-lgt-mlg-80: color-mix(in oklch, var(--color-lgt) 80%, var(--color-mlg));
 
-  --color-lgt-mlg-40: color-mix(in oklch, var(--color-lgt) 40%, var(--color-mlg));
-  --color-lgt-mlg-60: color-mix(in oklch, var(--color-lgt) 60%, var(--color-mlg));
-  --color-lgt-mlg-80: color-mix(in oklch, var(--color-lgt) 80%, var(--color-mlg));
+  --color-lgt-mdr-20: color-mix(in oklch, var(--color-lgt) 20%, var(--color-mdr));
+  --color-lgt-mdr-40: color-mix(in oklch, var(--color-lgt) 40%, var(--color-mdr));
+  --color-lgt-mlg-60: color-mix(in oklch, var(--color-lgt) 60%, var(--color-mdr));
+  --color-lgt-mlg-80: color-mix(in oklch, var(--color-lgt) 80%, var(--color-mdr));
 
   /* TEXT */
   --font-luxrom: "Luxurious Roman", serif;
