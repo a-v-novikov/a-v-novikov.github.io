@@ -10,6 +10,14 @@
      @apply  [&>h3]:hover:text-(--color-lgt-mlg-80) [&>h2]:hover:text-(--color-lgt) hover:text-(--color-lgt);
     }
 
+    div {
+      @apply block;
+    }
+
+    span {
+      @apply inline-block;
+    }
+
     h1 {
       @apply font-(family-name:--font-luxrom) text-(--color-lgt-mlg-80) font-bold;  /*font-bold bg-radial from-(--color-lgt) to-(--color-lgt-mlg-60) bg-clip-text text-transparent;*/
       text-shadow: 0px 0px 5px var(--color-mdr);
@@ -44,7 +52,7 @@
     div#page-contentsize {
       @apply max-md:w-full max-md:p-5 max-md:gap-5;
       @apply min-md:w-[80%] min-md:min-w-[768px] min-md:p-10 min-md:gap-5;
-      @apply min-xl:w-[70%] min-xl:min-w-[1023px] min-xl:p-15 min-xl:gap-10;
+      @apply min-xl:w-[70%] min-xl:min-w-[1023px] min-xl:p-15 min-xl:gap-9;
     }
 
     /* Branch sizing because it doesn't work otherwise */

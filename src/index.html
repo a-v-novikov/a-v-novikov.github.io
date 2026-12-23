@@ -3,18 +3,19 @@ title: home
 layout: default
 --- 
 
-<main class="min-md:h-full min-md:overflow-hidden flex flex-col max-md:gap-2 min-md:gap-5">     
+<div class="min-md:h-full min-md:overflow-hidden flex flex-col max-md:gap-2 min-md:gap-5">     
     <h1>you've found me!</h1>
-    <section class="flex max-md:flex-col max-md:gap-2 min-md:gap-5">
-        <article class="h-full p-5 flex-1 flex flex-col bg-(--color-mdr)">
-            <!-- Main -->
-            <!-- <div class="self-center flex-1 flex justify-center size-min-content"> -->
+    <div class="min-md:h-full flex max-md:flex-col max-md:gap-2 min-md:gap-5">
+        <main class="min-md:h-full flex flex-col p-5 bg-(--color-mdr) justify-start">
+            <div class="min-w-0 h-[35vh] flex-1">
+                <!-- Todo figure out the sacling here -->
                 <svg
-                    class="self-center m-5 flex"
+                
+                class="ml-auto mr-auto min-w-0 max-w-[85%] h-full"  
                     version="1.1"
                     id="svg1"
                     width="auto"
-                    height="auto"
+                    height="100%"
                     viewBox="0 0 562.84491 278.6984"
                     xmlns="http://www.w3.org/2000/svg"
                     xmlns:svg="http://www.w3.org/2000/svg">
@@ -29,23 +30,23 @@ layout: default
                         id="path25" />
                     </g>
                 </svg>
-            <!-- </div> -->
-        <p>
-                <strong>
-                    This website is still in the early stages of development.
-                    More content will be present in early Fall 2026. For now, you can look at the beautiful 404 page :)
-                </strong>
-            </p> 
-            <br>
-            <p>
-                I am a 3rd-year computer science student at the University of Waterloo. To learn more about my interests, visit the "about" page. 
-            </p>
-            <br>
-            <p>
-                To download a PDF copy of my CV, click here. You can also view my employment history, projects, and education on the "work" page. 
-            </p>
-        </article>
-        <aside class="h-full min-md:w-[20%] flex flex-col max-md:gap-2 min-md:gap-5">
+            </div>
+            <div>
+                <article>
+                    <p>
+                        <strong>
+                            This website is still in the early stages of development.
+                            More content will be present in 2027. For now, you can look at the beautiful 404 page :)
+                        </strong>
+                        <br>
+                        I am a 3rd-year computer science student at the University of Waterloo. To learn more about my interests, visit the "about" page. 
+                        <br>
+                        To download a PDF copy of my CV, click here. You can also view my employment history, projects, and education on the "work" page. 
+                    </p>
+                </article>
+            </div>
+        </main>
+        <aside class="max-h-full min-md:w-[20%] flex flex-col max-md:gap-2 min-md:gap-5">
             <article class="flex-1 bg-(--color-mdr)/60">
                 <!-- Small about -->
             </article>
@@ -56,5 +57,5 @@ layout: default
                 </p>
             </div>
         </aside>
-    </section>
-</main>
+    </div>
+</div>
