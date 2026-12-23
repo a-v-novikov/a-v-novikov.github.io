@@ -42,7 +42,7 @@
   }
 
   h1 {
-    @apply text-4xl;
+    @apply text-4xl text-(--clr-100)
   }
 
   h2 {
@@ -62,7 +62,7 @@
   }
 
   p {
-    @apply text-lg;
+    @apply text-lg text-(--clr-100)
   }
 }
 
@@ -77,12 +77,12 @@
   --clr-020: color-mix(in oklab, #060505 60%, #9a8889 40%);
   --clr-030: color-mix(in oklab, #060505 40%, #9a8889 60%);
   --clr-040: color-mix(in oklab, #060505 20%, #9a8889 80%);
-  --clr-050: var(--theme-med);
+  --clr-050: #9a8889;
   --clr-060: color-mix(in oklab, #9a8889 80%, #d3cbcb 20%);
   --clr-070: color-mix(in oklab, #9a8889 60%, #d3cbcb 40%);
   --clr-080: color-mix(in oklab, #9a8889 40%, #d3cbcb 60%);
   --clr-090: color-mix(in oklab, #9a8889 20%, #d3cbcb 80%);
-  --clr-100: var(--theme-lgt);
+  --clr-100: #d3cbcb;
 
   --clr-acc-1: #650000;
   --clr-acc-2: #00607a;
